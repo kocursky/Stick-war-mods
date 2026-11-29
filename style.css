@@ -14,21 +14,24 @@ a:link
 {
     color: yellow;
     text-decoration: none;
-    font-size: 150%;
+    font-size: 100%;
+    padding: 2px;
 }
 
 a:visited
 {
     color: yellow;
     text-decoration: none;
-    font-size: 150%;
+    font-size: 100%;
+    padding: 2px;
 }
 
 a:hover
 {
     color: orange;
     text-decoration: none;
-    font-size: 150%;
+    font-size: 100%;
+    padding: 2px;
 }
 
 body
@@ -63,4 +66,26 @@ body
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat
+}
+
+.game
+{
+    border: solid black 10px;
+    border-radius: 15px;
+    display: flex;
+    padding: 2px;
+    background-image: url(images/game_background.png);
+}
+
+.game_image
+{
+    display: flex;
+    padding: 2px;
+}
+
+.game_download
+{
+    text-align: center;
+    margin-left: 25%;
+    font-size: 20px;
 }
